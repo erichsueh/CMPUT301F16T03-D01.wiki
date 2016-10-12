@@ -3,4 +3,4 @@
 ### Concerning Use Cases
 The use case files all have similar structure and are named using the following convention:
 
-"[user story number] [use case title] Use Case" 
+"[user story number] [UseCaseTitle] Use Case" 
