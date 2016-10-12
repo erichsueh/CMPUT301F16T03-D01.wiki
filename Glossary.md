@@ -1,6 +1,8 @@
 ## Glossary
 NOTE: we need references for all of these definitions.
 
+System:
+
 User:
 
 Driver:
