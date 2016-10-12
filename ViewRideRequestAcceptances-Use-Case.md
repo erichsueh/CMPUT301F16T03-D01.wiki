@@ -16,40 +16,25 @@ Postcondition: Rider is reassured with the knowledge that someone is willing and
 
 Basic Flow:
 
-1. System prompts Rider to enter name of ride, start location, end location, when the ride is for, and how many people it is for.
+1. A driver on the system sees the ride request made by this rider.
 
-2. Based on the above information the system proposes a cost the rider can edit.
+2. This driver decides they would like to fill the request made by this rider and then indicates as much
 
-3. The rider confirms they would like this request saved.
+3. The system then saves the driver's profile to the ride request item in a list of drivers who have accepted the request
 
-4. The system saves this 'ride' and stores it in the rider's ride request list.
+4. As soon as the list of drivers who have accepted for a ride request is 1 or greater, the 'status' of the request is changed from 0 to 1 indicating a transition to the next stage of ride planning.
 
-5. The system displays this ride request list to the rider with the new addition as evidence of the event.
+5. A status change to a ride request item also causes it to change colour thus making the rider who made the request immediately aware of the development. (This colour change could be from colourless to yellow for example)
 
-Exceptions:
+Exceptions: NIL
 
-1. If Locations entered are not recognized locations
+Qualities: System propagates the ride request status change globally in under a minute.
 
-- Display error
-- Prompt rider for new location
+Constraints: The Rider must be online to view/get this notification.
 
-1. Time entered is not valid
+Includes: Rider must have logged into system. There must be at least 1 driver registered on the system.
 
-- Display error
-- Prompt rider for valid time
-
-1. If number of people entered is not an integer
-
-- Set field to 1
-- Continue
-
-Qualities: System saves ride and presents saved information in list format in under 2 seconds.
-
-Constraints: Locations must be accessible by car.
-
-Includes: Rider must have logged into system.
-
-Extends: CreateRideRequest, 
+Extends: CreateRideRequest, SeeCurrentRideRequests
 
 Related Artifacts: NIL
 
