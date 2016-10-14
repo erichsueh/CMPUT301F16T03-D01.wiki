@@ -20,8 +20,13 @@ Basic Flow:
 
 Exceptions:
 
- 2. The username is already associated with another user profile
-    2.1 The system displays an error, and prompts the user to try another username.
+2. The username is already associated with another user profile
+
+2.1 The system displays an error, and prompts the user to try another username.
+
+2.2 The user enters another username
+
+2.3 If this username is unique, return to step 3, else return to 2.1.
 
 
 Qualities: System creates the account and returns the user to the start screen in less than two seconds.
