@@ -21,7 +21,7 @@ As a rider, I want an estimate of a fair fare to offer to drivers.
 [US 01.07.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/01.07.01-RideRequestCompletionConfirmation-Use-Case)
 As a rider, I want to confirm the completion of a request and enable payment.
 
-[US 01.08.01]
+[US 01.08.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/01.08.01-RideRequestConfirmation-Use-Case)
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
 
