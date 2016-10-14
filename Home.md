@@ -15,5 +15,6 @@ The Glossary contains any special terminology in the application domain.
 The Release Plan will be used to help track progress on completing the requirements  
 [Release Plan](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Release-Plan)
 
-### Concerning User Interface Mockup
+### Concerning User Interface Mockup & StoryBoarding
 [User Interface Mockup](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLucky.png)
+[Rider Storyboard](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyRiderStory.png)
