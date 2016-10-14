@@ -1,23 +1,20 @@
 ## Glossary
 NOTE: we need references for all of these definitions.
+###Reference:  http://www.bluecloudsolutions.com/blog/mobile-app-dictionary/
 
-System:
+System: The app it self.
 
-User:
+User: The person an app was intended for.
 
-Driver:
+Driver: A user that uses the app as an driver of a ride request.
 
-Rider:
+Rider: A user that uses the app as an rider of a ride request.
 
-Username:
+Username: An ID for users (regardless of being a driver or rider). 
 
-Account/Profile:
+Account/Profile: Information that is tide to a specific username.
 
-Log in:
-
-Driver:
-
-Rider:
+Log in: Authentication on a given username and password in order to use the app, and retrieve information about that specific account from the server.
 
 Ride Request: Created by a rider, this item has all the details about a ride. Start Location, End Location, time the ride is to occur, number of passengers, status. Has a colour corresponding to its status.
 
