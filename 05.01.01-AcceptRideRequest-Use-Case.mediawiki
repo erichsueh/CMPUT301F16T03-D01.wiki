@@ -30,7 +30,9 @@ Constraints: NIL
 
 Includes: NIL.
 
-Related Artifacts: US 05.01.01, SearchRideRequests 
+Extends: SearchRideRequests 
+
+Related Artifacts: US 05.01.01
 
 Notes: NIL
 
