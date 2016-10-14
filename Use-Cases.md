@@ -84,7 +84,7 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 
 # Location
 
-[US 10.01.01]
+[US 10.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/US-10.01.01)
 As a rider, I want to specify a start and end geo locations on a map for a request.
 
 [US 10.02.01]
