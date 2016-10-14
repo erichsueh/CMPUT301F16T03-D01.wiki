@@ -4,7 +4,7 @@ Participating Users: New User
 
 Goal: New user successfully creates a user profile, including their name contact information, and a unique username.
 
-Trigger: New user chooses "New Account" from the app start page.
+Trigger: New user chooses "New Account" from the login screen.
 
 Precondition: The new user has a username in mind, and knows his own contact information.
 
@@ -16,7 +16,7 @@ Basic Flow:
 
 2. User provides his own name, contact information, and his desired username and password.
 
-3. The system saves the provided information, and returns the user to the login page.
+3. The system saves the provided information, and returns the user to the login screen.
 
 Exceptions:
 
