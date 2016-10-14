@@ -16,5 +16,5 @@ The Release Plan will be used to help track progress on completing the requireme
 [Release Plan](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Release-Plan)
 
 ### Concerning User Interface Mockup & StoryBoarding
-[User Interface Mockup](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLucky.png)
+[User Interface Mockup](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLucky.png)  
 [Rider Storyboard](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyRiderStory.png)
