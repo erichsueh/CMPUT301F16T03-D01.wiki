@@ -1,10 +1,3 @@
-### Concerning Use Cases
-The use case files all have similar structure and are named using the following convention:
-
-"[user story number] [UseCaseTitle] Use Case" 
-
-### User Stories
-
 # Requests
 
 [US 01.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/01.01.01-CreateRideRequest---Use-Case)
