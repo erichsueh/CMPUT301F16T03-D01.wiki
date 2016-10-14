@@ -12,7 +12,7 @@ Rider: A user that uses the app as an rider of a ride request.
 
 Username: An ID for users (regardless of being a driver or rider). 
 
-Account/Profile: Information that is tide to a specific username.
+Account/Profile: Information that is tied to a specific username.
 
 Log in: Authentication on a given username and password in order to use the app, and retrieve information about that specific account from the server.
 
