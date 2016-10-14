@@ -17,6 +17,7 @@ The Release Plan will be used to help track progress on completing the requireme
 
 ### Concerning User Interface Mockup & StoryBoarding
 This is our User Interface Plan for Appy go Lucky  
-[User Interface Mockup](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLucky.png)  
+[User Interface Mockup](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLucky.png)
+
 This is the rider Storyboard where the rider requests a destination from his location, then accepts the proposed price of the ride.  
 [Rider Storyboard](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyRiderStory.png)
