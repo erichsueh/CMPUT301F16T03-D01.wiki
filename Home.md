@@ -7,7 +7,7 @@ The use case files all have similar structure and are named using the following 
 
 ### User Stories
 
-Requests
+# Requests
 
 [US 01.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/01.01.01-CreateRideRequest---Use-Case)
 As a rider, I want to request rides between two locations.
@@ -34,12 +34,12 @@ As a rider, I want to confirm the completion of a request and enable payment.
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
 
-Status
+# Status
 
 [US 02.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/02.01.01-StatusUpdateResponse-Use-Case)
 As a rider or driver, I want to see the status of a request that I am involved in
 
-User profile
+# User profile
 
 [US 03.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/03.01.01-CreateUserProfile-Use-Case)
 As a user, I want a profile with a unique username and my contact information.
@@ -50,7 +50,7 @@ As a user, I want to edit the contact information in my profile.
 [US 03.03.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/03.03.01-ShowContactInfo-Use-Case)
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-Searching
+# Searching
 
 [US 04.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/04.01.01-SearchRideRequests-Use-Case)
 As a driver, I want to browse and search for open requests by geo-location.
@@ -58,7 +58,7 @@ As a driver, I want to browse and search for open requests by geo-location.
 [US 04.02.01]
 As a driver, I want to browse and search for open requests by keyword.
 
-Accepting
+# Accepting
 
 [US 05.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/05.01.01-AcceptRideRequest-Use-Case)
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
@@ -74,7 +74,7 @@ As a driver, I want to be notified if my ride offer was accepted.
 
 
 
-Offline Behaviour
+# Offline Behaviour
 
 [US 08.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/08.01.01-SeeOfflineDriverRequestsAccepted-Use-Case)
 As an driver, I want to see requests that I already accepted while offline.
@@ -91,7 +91,7 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 
 
 
-Location
+# Location
 
 [US 10.01.01]
 As a rider, I want to specify a start and end geo locations on a map for a request.
