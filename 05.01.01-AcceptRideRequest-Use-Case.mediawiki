@@ -1,0 +1,37 @@
+Use Case Name: AcceptRideRequest
+
+Participating Users: Driver
+
+Goal: Accept a ride request (and the associated payment) that the driver agrees with.
+
+Trigger: Driver searches for ride requests by keyword or geolocation (see SearchRideRequests).
+
+Precondition: Driver is signed in, ride requests exist in the system.
+
+Postcondition: Driver is now associated with a new ride request, and the associated rider is notified.
+
+Basic Flow:
+
+1. System presents list of ride requests.
+
+2. Driver chooses a request which he may want to accept.
+
+3. System presents more detailed information about the request, including a map of start and end locations.
+
+4. Driver indicates that he accepts the request.
+
+5. System associated the driver with the request, notifies the rider, and returns the driver to the previous screen.
+
+Exceptions: None
+
+Qualities: Acceptance is processed withing two seconds.
+
+Constraints: NIL
+
+Includes: NIL.
+
+Related Artifacts: US 05.01.01, SearchRideRequests 
+
+Notes: NIL
+
+Open Issues: Yet to be implemented. 
