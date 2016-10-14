@@ -20,7 +20,7 @@ Basic Flow:
 
 Exceptions:
 
-2. The username is already associated with another user profile
+2. The desired username is already associated with another user profile
 
 2.1 The system displays an error, and prompts the user to try another username.
 
