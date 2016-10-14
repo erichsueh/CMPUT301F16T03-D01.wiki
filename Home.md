@@ -21,3 +21,6 @@ This is our User Interface Plan for Appy go Lucky
 
 This is the rider Storyboard where the rider requests a destination from his location, then accepts the proposed price of the ride.  
 [Rider Storyboard](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyRiderStory.png)
+
+
+(Edited most of the pages for ease of use and navigation)
