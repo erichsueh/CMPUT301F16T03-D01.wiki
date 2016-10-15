@@ -45,8 +45,6 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 
 [US 04.01.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/04.01.01-SearchRideRequests-Use-Case)
 As a driver, I want to browse and search for open requests by geo-location.
-
-[US 04.02.01]
 As a driver, I want to browse and search for open requests by keyword.
 
 # Accepting
@@ -56,8 +54,6 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 
 [US 05.02.01](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/05.02.01-ViewAcceptedRideRequests-Use-Case)
 As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
-
-[US 05.03.01]
 As a driver, I want to see if my acceptance was accepted.
 
 [US 05.04.01]
