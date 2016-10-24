@@ -9,11 +9,11 @@ Driver: A user that uses the app as an driver of a ride request.
 
 Rider: A user that uses the app as an rider of a ride request.
 
-Username: An ID for users (regardless of being a driver or rider). 
+[Username](http://www.dictionary.com/browse/username?s=t): An unique ID for users, that will be used to log in to the system or access a user's profile information. (regardless of being a driver or rider). 
 
-Account/Profile: Information that is tied to a specific username.
+Profile: Information that is tied to a specific username.
 
-Log in: Authentication on a given username and password in order to use the app, and retrieve information about that specific account from the server.
+[Log in](http://www.dictionary.com/browse/log): Authentication on a given username and password in order to use the app, and retrieve information about that specific account from the server.
 
 Ride Request: Created by a rider, this item has all the details about a ride. Start Location, End Location, time the ride is to occur, number of passengers, status. Has a colour corresponding to its status.
 
