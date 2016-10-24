@@ -34,3 +34,5 @@ References and Licenses
 Location search done
 
 Offline mode and online mode
+
+UML updated according to what has changed
