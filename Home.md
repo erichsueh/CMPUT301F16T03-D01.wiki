@@ -2,7 +2,7 @@
 
 ### Concerning Use Cases
 The use case files all have similar structure and are named using the following convention:  
-"[user story number] [UseCaseTitle] Use Case"   
+"UC[user case number] [UseCaseTitle]"   
 [User Stories](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Use-Cases)
 
 
