@@ -24,7 +24,7 @@ This is the rider Storyboard where the rider requests a destination from his loc
 
 ### Concerning UML Diagram
 This diagram gives an overview of our proposed application design.
-[UML application design](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyUML.png)
+[UML](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/AppyGoLuckyUML.png)
 
 
 (Edited most of the pages for ease of use and navigation)-Eric
