@@ -3,7 +3,7 @@
 
 System: The app itself.
 
-User: The person an app was intended for.
+[User](http://www.bluecloudsolutions.com/blog/mobile-app-dictionary/): The person an app was intended for.
 
 Driver: A user that uses the app as an driver of a ride request.
 
