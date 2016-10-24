@@ -1,5 +1,4 @@
 ## Glossary
-###Reference:  http://www.bluecloudsolutions.com/blog/mobile-app-dictionary/
 
 System: The app itself.
 
@@ -11,7 +10,7 @@ Rider: A user that uses the app as an rider of a ride request.
 
 [Username](http://www.dictionary.com/browse/username?s=t): An unique ID for users, that will be used to log in to the system or access a user's profile information. (regardless of being a driver or rider). 
 
-Profile: Information that is tied to a specific username.
+[Profile](http://www.dictionary.com/browse/profile): Information and statistics associated with a user's account.
 
 [Log in](http://www.dictionary.com/browse/log): Authentication on a given username and password in order to use the app, and retrieve information about that specific account from the server.
 
