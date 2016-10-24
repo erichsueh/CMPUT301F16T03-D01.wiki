@@ -1,9 +1,9 @@
 ##Release Plan
 
-###Project Part 3
-UML done
+###Project Part 3: Due October 24th 2016
+UML Class Diagram Completed
 
-###Project Part 4
+###Project Part 4: Due November 14th 2016
 Classes have to be declared and done
 
 All buttons need to be functioning
@@ -18,7 +18,9 @@ Authentication for driver and user
 
 Google map view done
 
-###Project Part 5
+UML updated according to what has changed
+
+###Project Part 5: Due November 28th 2016
 Address customer feedback and problems
 
 Test cases done
