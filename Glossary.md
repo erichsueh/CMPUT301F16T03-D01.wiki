@@ -1,6 +1,6 @@
 ## Glossary
 
-System: The app itself.
+[System, application](http://www.dictionary.com/browse/application): The software which tracks user profiles and ride requests.
 
 [User](http://www.bluecloudsolutions.com/blog/mobile-app-dictionary/): The person an app was intended for.
 
