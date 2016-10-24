@@ -1,5 +1,4 @@
 ## Glossary
-NOTE: we need references for all of these definitions.
 ###Reference:  http://www.bluecloudsolutions.com/blog/mobile-app-dictionary/
 
 System: The app itself.
