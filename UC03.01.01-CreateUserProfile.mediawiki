@@ -8,13 +8,13 @@ Trigger: New user chooses "New Account" from the login screen.
 
 Precondition: The new user has a username in mind, and knows his own contact information.
 
-Postcondition: The new user has a unique username and password which they can use to log in, and their contact information is associated with that username.
+Postcondition: The new user has a unique username which they can use to log in, and their contact information is associated with that username.
 
 Basic Flow:
 
-1. System requests the user's name, contact information, desired username, and password.
+1. System requests the user's name, contact information, and desired username.
 
-2. User provides his own name, contact information, and his desired username and password.
+2. User provides his own name, contact information, and his desired username.
 
 3. The system saves the provided information, and returns the user to the login screen.
 
