@@ -26,6 +26,8 @@ There are several components of our project that reused code. Examples include:
 Parts of the JSONMaps class - 
 (Reference:http://stackoverflow.com/questions/14702621/answer-draw-path-between-two-points-using-google-maps-android-api-v2)
 
+ElasticSearchUserController class - the functions in this class are based off work we did in the labs.
+
 
 ### Concerning Glossary
 The Glossary contains any special terminology in the application domain.  
