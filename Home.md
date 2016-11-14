@@ -30,7 +30,7 @@ ElasticSearchUserController class - the functions in this class are based off wo
 
 ### 3rd party code
 
-JEST
+JEST (used for communicating with the elastic search server)
 
 Copyright 2013 www.searchly.com
 
