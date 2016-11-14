@@ -4,27 +4,29 @@
 UML Class Diagram Completed
 
 ###Project Part 4: Due November 14th 2016
+Addressed TA feedback
+
 Model Classes have to be declared and done
 
-All buttons need to be functioning
+Buttons pertaining to code already implemented need to be functioning
 
-All the list views need to work and update correctly
-
-The GUI needs to be done
+Part of the GUI needs to be done (the part that represents what portion of the code has been implemented)
 
 Code documentation Java doc
 
-Username entry correctly retrieves user profile
-
-Google/OSM map-view done
+Google/OSM map-view working
 
 UML updated according to what has changed
 
-Location search done/Elastic search
+Location search/Elastic search is working
 
-Test cases mostly done/test driven development used
+Test cases are keeping up with development/test driven development used
 
 ###Project Part 5: Due November 28th 2016
+Username entry correctly retrieves user profile
+
+All the list views need to work and update correctly
+
 Address customer feedback and problems
 
 Robust set of Test cases done
