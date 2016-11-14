@@ -22,8 +22,8 @@ This diagram gives an overview of our proposed application design.
 
 ### Reuse Statement
 There are several components of our project that reused code. Examples include:
-Parts of the JSONMaps class - 
 
+Parts of the JSONMaps class - 
 (Reference:http://stackoverflow.com/questions/14702621/answer-draw-path-between-two-points-using-google-maps-android-api-v2)
 
 
