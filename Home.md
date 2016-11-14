@@ -5,12 +5,6 @@ The use case files all have similar structure and are named using the following 
 "UC[user case number] [UseCaseTitle]"   
 [User Stories](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Use-Cases)
 
-
-### Concerning Glossary
-The Glossary contains any special terminology in the application domain.  
-[Glossary](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Glossary)
-
-
 ### Concerning Release Plan
 The Release Plan will be used to help track progress on completing the requirements  
 [Release Plan](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Release-Plan)
@@ -25,6 +19,16 @@ This is the rider Storyboard where the rider requests a destination from his loc
 ### Concerning UML Diagram
 This diagram gives an overview of our proposed application design.  
 [UML](https://github.com/erichsueh/CMPUT301F16T03-D01/blob/master/docs/PlanningFolder/AppyGoLuckyUML.png)
+
+### Reuse Statement
+There are several components of our project that reused code. Examples include:
+Parts of the JSONMaps class - 
+(Reference:http://stackoverflow.com/questions/14702621/answer-draw-path-between-two-points-using-google-maps-android-api-v2)
+
+
+### Concerning Glossary
+The Glossary contains any special terminology in the application domain.  
+[Glossary](https://github.com/erichsueh/CMPUT301F16T03-D01/wiki/Glossary)
 
 
 (Edited most of the pages for ease of use and navigation)-Eric
