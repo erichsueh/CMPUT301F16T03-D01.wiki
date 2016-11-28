@@ -48,3 +48,7 @@ Address customer feedback and problems
 Adding in online payment for customer
 
 Notification even when app is closed
+
+Get offline mode done
+
+Make syncing functions work
