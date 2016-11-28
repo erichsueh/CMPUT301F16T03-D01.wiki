@@ -6,37 +6,37 @@ UML Class Diagram Completed
 ###Project Part 4: Due November 14th 2016
 Addressed TA feedback
 
-Model Classes have to be declared and done
+Model Classes have to be declared and done [Done]
 
-Buttons pertaining to code already implemented need to be functioning
+Buttons pertaining to code already implemented need to be functioning [Done]
 
-Part of the GUI needs to be done (the part that represents what portion of the code has been implemented)
+Part of the GUI needs to be done (the part that represents what portion of the code has been implemented) [Done]
 
-Code documentation Java doc
+Code documentation Java doc [Done]
 
-Google/OSM map-view working
+Google/OSM map-view working[Done]
 
-UML updated according to what has changed
+UML updated according to what has changed [Done]
 
-Location search/Elastic search is working
+Location search/Elastic search is working [Done]
 
-Test cases are keeping up with development/test driven development used
+Test cases are keeping up with development/test driven development used [Done]
 
 ###Project Part 5: Due November 28th 2016
-Username entry correctly retrieves user profile
+Username entry correctly retrieves user profile [Done]
 
-All the list views need to work and update correctly
+All the list views need to work and update correctly [Done]
 
-Address customer feedback and problems
+Address customer feedback and problems [Done]?
 
-Robust set of Test cases done
+Robust set of Test cases done 
 
-Prototype code done
+Prototype code done [Done]
 
-Video demo on prototype
+Video demo on prototype [Done]
 
-References and Licenses 
+References and Licenses [Done]
 
-Offline mode and online mode
+Offline mode and online mode [Maybedone?]
 
-UML updated according to what has changed
+UML updated according to what has changed [Done]
