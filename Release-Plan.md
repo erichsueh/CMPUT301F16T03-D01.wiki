@@ -40,3 +40,11 @@ References and Licenses [Done]
 Offline mode and online mode [Maybedone?]
 
 UML updated according to what has changed [Done]
+
+###Project Part 6: Future updates
+
+Address customer feedback and problems
+
+Adding in online payment for customer
+
+Notification even when app is closed
